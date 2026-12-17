@@ -1,0 +1,6 @@
+{
+  "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }],
+  "crons": [
+    { "path": "/cron/ambrogio/daily", "schedule": "30 6 * * *" }
+  ]
+}
